@@ -1,9 +1,9 @@
 <div align="center">
 
 <!-- Reemplaza 'URL-DE-TU-BANNER' con el link de tu banner cuando lo subas -->
-<img src="https://github.com/vlad-devcore/vlad-devcore/blob/main/assets/Banner.png" alt="Banner" width="100%"/>
+<img src="https://github.com/XimenaLopezMedina03/XimenaLopezMedina03/blob/main/assets/banner.png" alt="Banner" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=750&lines=Estudiante+de+Ingenier%C3%ADa+de+Software+con+IA;Desarrolladora+Java;Aprendiendo+SQL+y+Backend;Construyendo+proyectos+cada+d%C3%ADa" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&duration=3500&pause=1000&color=90D5FF&center=true&vCenter=true&width=750&lines=Estudiante+de+Ingenier%C3%ADa+de+Software+con+IA;Desarrolladora+Java;Aprendiendo+SQL+y+Backend;Construyendo+proyectos+cada+d%C3%ADa" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ximena-lopez-medina-a9852b424/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=About.me&logoColor=white)](https://github.com/XimenaLopezMedina03)
