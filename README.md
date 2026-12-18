@@ -125,7 +125,7 @@ Proyecto desarrollado para administrar información mediante operaciones de crea
 ```java
 public class Ximena {
     String estadoActual = "Estudiante del 4to Ciclo de Ingeniería de Software con IA";
-    String[] enfoque = {"Java", "Frontend", "SQL"};
+    String[] enfoque = {"HTML", "Java", "Frontend", "SQL"};
     String[] aprendiendo = {"POO","Lógica de Programación","HTML", "CSS"};
     String[] intereses = {"Desarrollo de Software", "Bases de Datos", "Desarrollo web"};
     String[] metas = {"Desarrollar software completo y seguir aprendiendo nuevas tecnologías"};
