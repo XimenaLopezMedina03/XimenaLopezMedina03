@@ -148,7 +148,7 @@ Un espacio para relajarme y expresar mi creatividad
 <td align="center" width="25%">
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTVrMzdiZmNsb3czb2Yzc2UwZnE4bHdua3Z6dWlrZXRjNXJkb2M1eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/10YpWPBU7GAYwM/giphy.gif" width="100" /><br>
 <b>Música</b><br>
-Disfruto escuchar música porque me inspirar.
+Disfruto escuchar música porque me inspira.
 </td>
 <td align="center" width="25%">
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmF1cTJ0bGF5ZTh1eHl6aXhhbzAxcGNjb25renMyNDFjNWVrOGFpYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/odIt5RqXhRsDm/giphy.gif" width="150" /><br>
